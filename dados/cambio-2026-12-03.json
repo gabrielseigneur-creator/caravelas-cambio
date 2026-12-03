@@ -1,0 +1,16 @@
+{
+ "gerado_em": "2026-12-03T13:22:21+00:00",
+ "taxas": [
+  {
+   "par": "USD/BRL",
+   "fonte": "BCB PTAX (venda)",
+   "taxa": 5.5912,
+   "compra": 5.5906,
+   "data": "2026-12-02"
+  }
+ ],
+ "erros": [
+  "ecb: HTTPError: HTTP Error 503: Service Temporarily Unavailable"
+ ],
+ "status": "degradado"
+}
