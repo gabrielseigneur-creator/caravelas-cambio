@@ -1,25 +1,25 @@
 {
- "gerado_em": "2026-12-22T17:57:57+00:00",
+ "gerado_em": "2026-12-23T17:53:33+00:00",
  "taxas": [
   {
    "par": "USD/BRL",
    "fonte": "BCB PTAX (venda)",
-   "taxa": 5.6635,
-   "compra": 5.6629,
-   "data": "2026-12-22"
+   "taxa": 5.6568,
+   "compra": 5.6562,
+   "data": "2026-12-23"
   },
   {
    "par": "EUR/USD",
    "fonte": "BCE taxa de referência",
-   "taxa": 1.069,
-   "data": "2026-12-22"
+   "taxa": 1.0678,
+   "data": "2026-12-23"
   }
  ],
  "erros": [],
  "derivadas": [
   {
    "par": "EUR/BRL",
-   "taxa": 6.054282,
+   "taxa": 6.040331,
    "nota": "PTAX venda × BCE; datas podem diferir"
   }
  ],
